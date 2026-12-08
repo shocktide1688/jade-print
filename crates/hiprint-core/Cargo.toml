@@ -1,0 +1,27 @@
+[package]
+name = "hiprint-core"
+description = "jade-print client core: socket.io server/client, config, print log store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hiprint-proto = { path = "../hiprint-proto" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
+base64 = { workspace = true }
+async-trait = "0.1"
+axum = { version = "0.8", features = ["ws"] }
+futures-util = "0.3"
+rusqlite = { version = "0.34", features = ["bundled"] }
+chrono = { version = "0.4", default-features = false, features = ["std", "alloc"] }
+tokio-tungstenite = "0.24"
+url = "2"
+
+[dev-dependencies]
+tracing-subscriber = { workspace = true }

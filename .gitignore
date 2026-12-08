@@ -1,0 +1,17 @@
+/target
+**/node_modules
+/tests/conformance/package-lock.json
+
+# macOS
+.DS_Store
+._*
+
+# Rust
+**/target
+
+# Tauri auto-generated
+src-tauri/gen
+
+# Node
+**/node_modules
+tests/conformance/package-lock.json

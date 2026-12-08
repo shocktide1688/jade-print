@@ -1,0 +1,234 @@
+{
+ "printers": {
+  "plain": {
+   "url": {
+    "protocol": "http:",
+    "slashes": true,
+    "auth": null,
+    "host": "192.168.1.50:631",
+    "port": "631",
+    "hostname": "192.168.1.50",
+    "hash": null,
+    "search": null,
+    "query": null,
+    "pathname": "/ipp/print",
+    "path": "/ipp/print",
+    "href": "http://192.168.1.50:631/ipp/print"
+   },
+   "version": "2.0",
+   "uri": "ipp://192.168.1.50:631/ipp/print",
+   "charset": "utf-8",
+   "language": "en-us"
+  },
+  "withOpts": {
+   "url": {
+    "protocol": "ipp:",
+    "slashes": true,
+    "auth": null,
+    "host": "printer.local",
+    "port": null,
+    "hostname": "printer.local",
+    "hash": null,
+    "search": null,
+    "query": null,
+    "pathname": "/ipp/print",
+    "path": "/ipp/print",
+    "href": "ipp://printer.local/ipp/print"
+   },
+   "version": "1.1",
+   "uri": "ipp://printer.local/ipp/print",
+   "charset": "gbk",
+   "language": "zh-cn"
+  },
+  "bareHost": {
+   "url": {
+    "protocol": "http:",
+    "slashes": true,
+    "auth": null,
+    "host": "printer:631",
+    "port": "631",
+    "hostname": "printer",
+    "hash": null,
+    "search": null,
+    "query": null,
+    "pathname": "/",
+    "path": "/",
+    "href": "http://printer:631/"
+   },
+   "version": "2.0",
+   "uri": "ipp://printer:631/",
+   "charset": "utf-8",
+   "language": "en-us"
+  },
+  "noPort": {
+   "url": {
+    "protocol": "http:",
+    "slashes": true,
+    "auth": null,
+    "host": "printer",
+    "port": null,
+    "hostname": "printer",
+    "hash": null,
+    "search": null,
+    "query": null,
+    "pathname": "/ipp/print",
+    "path": "/ipp/print",
+    "href": "http://printer/ipp/print"
+   },
+   "version": "2.0",
+   "uri": "ipp://printer/ipp/print",
+   "charset": "utf-8",
+   "language": "en-us"
+  },
+  "ippScheme": {
+   "url": {
+    "protocol": "ipp:",
+    "slashes": true,
+    "auth": null,
+    "host": "10.0.0.9",
+    "port": null,
+    "hostname": "10.0.0.9",
+    "hash": null,
+    "search": null,
+    "query": null,
+    "pathname": "/ipp",
+    "path": "/ipp",
+    "href": "ipp://10.0.0.9/ipp"
+   },
+   "version": "2.0",
+   "uri": "ipp://10.0.0.9/ipp",
+   "charset": "utf-8",
+   "language": "en-us"
+  }
+ },
+ "response": {
+  "hex": "020000000000006301470012617474726962757465732d6368617273657400057574662d3848001b617474726962757465732d6e61747572616c2d6c616e67756167650005656e2d757345000b7072696e7465722d757269001c6970703a2f2f3139322e3136382e312e35302f6970702f7072696e740442000c7072696e7465722d6e616d65000558502d353823000d7072696e7465722d73746174650004000000032200197072696e7465722d69732d616363657074696e672d6a6f6273000101330010636f706965732d737570706f7274656400080000000000000000330000000800000000000000002300177072696e742d7175616c6974792d737570706f7274656400040000000323000000040000000503",
+  "res": {
+   "version": "2.0",
+   "statusCode": "successful-ok",
+   "id": 99,
+   "operation-attributes-tag": {
+    "attributes-charset": "utf-8",
+    "attributes-natural-language": "en-us",
+    "printer-uri": "ipp://192.168.1.50/ipp/print"
+   },
+   "printer-attributes-tag": {
+    "printer-name": "XP-58",
+    "printer-state": "idle",
+    "printer-is-accepting-jobs": true,
+    "copies-supported": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "print-quality-supported": [
+     "draft",
+     "high"
+    ]
+   }
+  }
+ },
+ "behaviors": {
+  "overlappingOpAndStatus": {
+   "version": "2.0",
+   "statusCode": "successful-ok",
+   "id": 1
+  },
+  "unknownGroupDropped": "0200000b0000000501470012617474726962757465732d6368617273657400057574662d3848001b617474726962757465732d6e61747572616c2d6c616e67756167650005656e2d757345000b7072696e7465722d75726900086970703a2f2f702f03",
+  "printJobResponse": {
+   "version": "2.0",
+   "statusCode": "successful-ok",
+   "id": 3,
+   "operation-attributes-tag": {
+    "attributes-charset": "utf-8"
+   },
+   "job-attributes-tag": {
+    "job-id": 42,
+    "job-state": "processing"
+   }
+  }
+ },
+ "cases": {
+  "getPrinterAttributes": {
+   "request_id": null,
+   "hex": "0200000b024cdf6601470012617474726962757465732d6368617273657400057574662d3848001b617474726962757465732d6e61747572616c2d6c616e67756167650005656e2d757345000b7072696e7465722d75726900206970703a2f2f3139322e3136382e312e35303a3633312f6970702f7072696e7403"
+  },
+  "printJob": {
+   "hex": "0200000200add55a01470012617474726962757465732d6368617273657400057574662d3848001b617474726962757465732d6e61747572616c2d6c616e67756167650005656e2d757345000b7072696e7465722d75726900206970703a2f2f3139322e3136382e312e35303a3633312f6970702f7072696e7442001472657175657374696e672d757365722d6e616d65000768695072696e744200086a6f622d6e616d65000ce8aea2e58d95e5b08fe7a5a849000f646f63756d656e742d666f726d6174000f6170706c69636174696f6e2f70646602210006636f70696573000400000002440005736964657300096f6e652d736964656423000d7072696e742d7175616c69747900040000000503255044462d312e340a",
+   "reparsed": {
+    "version": "2.0",
+    "operation": "Print-Job",
+    "statusCode": "successful-ok-conflicting-attributes",
+    "id": 99712706,
+    "operation-attributes-tag": {
+     "attributes-charset": "utf-8",
+     "attributes-natural-language": "en-us",
+     "printer-uri": "ipp://192.168.1.50:631/ipp/print",
+     "requesting-user-name": "hiPrint",
+     "job-name": "订单小票",
+     "document-format": "application/pdf"
+    },
+    "job-attributes-tag": {
+     "copies": 2,
+     "sides": "one-sided",
+     "print-quality": "high"
+    },
+    "data": "%PDF-1.4\n"
+   }
+  },
+  "printJobCollection": {
+   "hex": "02000002013de49c01470012617474726962757465732d6368617273657400057574662d3848001b617474726962757465732d6e61747572616c2d6c616e67756167650005656e2d757345000b7072696e7465722d75726900206970703a2f2f3139322e3136382e312e35303a3633312f6970702f7072696e7442001472657175657374696e672d757365722d6e616d65000768695072696e74023400096d656469612d636f6c00004a0000000a6d656469612d73697a6534000000004a0000000b782d64696d656e73696f6e2100000004000002444a0000000b792d64696d656e73696f6e2100000004000003e83700000000370000000023000a66696e697368696e67730004000000042300000004000000052300156f7269656e746174696f6e2d7265717565737465640004000000030368656c6c6f",
+   "reparsed": {
+    "version": "2.0",
+    "operation": "Print-Job",
+    "statusCode": "successful-ok-conflicting-attributes",
+    "id": 20833436,
+    "operation-attributes-tag": {
+     "attributes-charset": "utf-8",
+     "attributes-natural-language": "en-us",
+     "printer-uri": "ipp://192.168.1.50:631/ipp/print",
+     "requesting-user-name": "hiPrint"
+    },
+    "job-attributes-tag": {
+     "media-col": {
+      "media-size": {
+       "x-dimension": 580,
+       "y-dimension": 1000
+      }
+     },
+     "finishings": [
+      "staple",
+      "punch"
+     ],
+     "orientation-requested": "portrait"
+    },
+    "data": "hello"
+   }
+  },
+  "cancelJob": {
+   "hex": "020000080083377a01470012617474726962757465732d6368617273657400057574662d3848001b617474726962757465732d6e61747572616c2d6c616e67756167650005656e2d757345000b7072696e7465722d75726900206970703a2f2f3139322e3136382e312e35303a3633312f6970702f7072696e742100066a6f622d696400040000002a42001472657175657374696e672d757365722d6e616d65000768695072696e7403"
+  },
+  "rawGetJobs": {
+   "hex": "0101000a000000070142001472657175657374696e672d757365722d6e616d65000768695072696e7444000a77686963682d6a6f62730009636f6d706c6574656403"
+  },
+  "jobUri": {
+   "hex": "020000090196113901470012617474726962757465732d6368617273657400057574662d3848001b617474726962757465732d6e61747572616c2d6c616e67756167650005656e2d75734500076a6f622d757269001e6970703a2f2f3139322e3136382e312e35303a3633312f6a6f62732f343242001472657175657374696e672d757365722d6e616d65000768695072696e7403",
+   "reparsed": {
+    "version": "2.0",
+    "operation": "Get-Job-Attributes",
+    "id": 47205407,
+    "operation-attributes-tag": {
+     "attributes-charset": "utf-8",
+     "attributes-natural-language": "en-us",
+     "job-uri": "ipp://192.168.1.50:631/jobs/42",
+     "requesting-user-name": "hiPrint"
+    }
+   }
+  }
+ }
+}

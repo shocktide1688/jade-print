@@ -1,0 +1,42 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/hiprint-proto",
+  "crates/hiprint-core",
+  "crates/hiprint-platform",
+  "src-tauri",
+]
+
+[workspace.package]
+# clientInfo.version 是协议可见字段：vue-plugin-hiprint 与中转服务会按版本做特性门控
+# （README 里 render-* 要求 ^1.0.12-beta7、blob_pdf 要求 ^1.0.14-beta4）。
+# 从 1.1.0 起步可满足所有既有门控，同时与老客户端的 1.0.x 线区分开。
+version = "1.1.0"
+edition = "2021"
+license = "MIT"
+rust-version = "1.77"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+base64 = "0.22"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v7"] }
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-build = { version = "2", features = [] }
+tauri-plugin-single-instance = "2"
+tauri-plugin-autostart = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+async-trait = "0.1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

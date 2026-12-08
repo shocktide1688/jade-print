@@ -1,0 +1,13 @@
+[package]
+name = "hiprint-proto"
+description = "Engine.IO v3/v4 + Socket.IO wire protocol codec for hiprint"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+base64 = { workspace = true }

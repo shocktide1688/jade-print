@@ -1,0 +1,5 @@
+{
+  "identifier": "default",
+  "windows": ["main", "set", "printlog", "render", "print"],
+  "permissions": ["core:default"]
+}
